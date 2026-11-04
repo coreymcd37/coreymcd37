@@ -27,6 +27,10 @@ An open agent skill and guide for saving money and usage credit when using AI mo
 ### More on my site
 [CMD-R](https://coreymcdaniel.com/projects/cmd-r/) (browser arcade game) · [Government Funding Pathways](https://coreymcdaniel.com/projects/funding-gateway/) · [Credit Reset Planner](https://coreymcdaniel.com/projects/credit-reset-planner/) · [Cognitive Prism](https://coreymcdaniel.com/projects/cognitive-prism/) · [Research Finder](https://coreymcdaniel.com/projects/research-finder/)
 
+## Open source
+
+🌍 Contributed Russian and Spanish translations to [Mealie](https://github.com/mealie-recipes/mealie), a self-hosted recipe manager, via [Crowdin](https://crowdin.com/project/mealie).
+
 ## Skills and stack
 
 - **Languages:** TypeScript, JavaScript, HTML, CSS, Python (scripting), PHP and MySQL (earlier work)
