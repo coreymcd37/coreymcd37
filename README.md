@@ -1,14 +1,17 @@
 # Hi, I'm Corey McDaniel
 
-I build fast, accessible websites and practical web tools, and I use AI as a serious part of how I work. I like taking real-world problems (going solar, finding funding, managing credit, getting more out of AI tools) and turning them into clear, usable products.
+I build fast, accessible websites and practical web tools, that people can use for their benefit. I like taking real-world problems (going solar, finding funding, managing credit, getting resources, finding assistance) and turning them into clear, usable products.
 
 🌐 [coreymcdaniel.com](https://coreymcdaniel.com)
 
 ## What I build
 
-- **Websites that ship** – mobile-first, accessible (WCAG 2.2 AA), SEO-ready sites with light and dark modes
-- **Interactive tools** – calculators, planners, quizzes and reports that run in the browser and keep data private
-- **AI workflows** – prompts and processes that make AI output more reliable and less expensive
+- **Websites that ship** – Mobile-first, accessible (WCAG 2.2 AA), SEO-ready sites with light and dark modes
+- **Interactive tools** – Calculators, planners, quizzes and reports that run in the browser and keep data private
+- **AI workflows** – Prompt engineering and processes integrations that make AI output more reliable results and less expensive queries
+- **Custom Security Systems** - I design custom home networking solutions and video security systems with top resolution, AI-powered cameras, real-time motion analytics, encrypted cloud storage, and instant remote access
+- **360 Virtual Tours** - Design and build out of 360 interactive virtual tours, I have created VTs for condominium developments, hotels and real-estate, shopping mall commercial sells and more
+- **multi-Step Forms** - Interactive forms that engage customers, visitors, and web traffic in order to covert into leads and or data analytics
 
 ## Featured projects
 
@@ -43,9 +46,7 @@ An open agent skill and guide for saving money and usage credit when using AI mo
 
 ## How I work
 
-I've been creating content and building websites on and off for a long time, for companies I've worked at, as a consultant, and through side projects. My strength is developing unique options and action plans that help companies stand out and shine. I also worked in acquisitions, where I would come in as a regular staff member and figure out why productivity was down, where the gaps were, and where the team needed restructuring.
-
-By understanding a company's workflow and needs, then reviewing the systems in place, both digital and physical, the answers usually became clear. That work made me a well-rounded professional who can wear many hats. AI has greatly amplified my capabilities, and as I see it, the future looks bright for all of us. I'm looking forward to working on new and exciting projects.
+My approach is about building strong relationships, bringing fresh ideas, and leading a team to make them happen. I stay connected with clients and partners, because trust opens the best doors. I'm always looking for new strategies, whether that's a new partnership, a better way to reach customers, or a creative way to grow and engage an audience. I like to test ideas quickly and adjust based on the results. On the management side, I set clear goals, keep everyone aligned on priorities, and coach my team so they feel supported and motivated. I keep an eye on the numbers, but my real focus is on teamwork and steady momentum that drives results and benefits everyone involved.
 
 ## Contact
 
