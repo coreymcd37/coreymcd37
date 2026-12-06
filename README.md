@@ -1,52 +1,60 @@
 # Hi, I'm Corey McDaniel
 
-I build fast, accessible websites and practical web tools, that people can use for their benefit. I like taking real-world problems (going solar, finding funding, managing credit, getting resources, finding assistance) and turning them into clear, usable products.
+I build companies, and I make them work. Business development, operations management, research and development: I've done it across industries and around the world, and I know that what worked yesterday won't always work tomorrow. So I adapt, and I help others do the same.
+
+Realistic · Useful · Approachable
 
 🌐 [coreymcdaniel.com](https://coreymcdaniel.com)
 
 ## What I build
 
-- **Websites that ship** – Mobile-first, accessible (WCAG 2.2 AA), SEO-ready sites with light and dark modes
+- **Business growth strategies** – Specific, measurable plans that increase traffic, win customers and turn interest into sales
+- **Process and operations** – Strategic plans and streamlined processes that help a company operate with less friction and more consistency
+- **Lead and sales conversion** – Websites, multi-step forms and digital funnels that move visitors from first click to closed deal
 - **Interactive tools** – Calculators, planners, quizzes and reports that run in the browser and keep data private
-- **AI workflows** – Prompt engineering and processes integrations that make AI output more reliable results and less expensive queries
-- **Custom Security Systems** - I design custom home networking solutions and video security systems with top resolution, AI-powered cameras, real-time motion analytics, encrypted cloud storage, and instant remote access
-- **360 Virtual Tours** - Design and build out of 360 interactive virtual tours, I have created VTs for condominium developments, hotels and real-estate, shopping mall commercial sells and more
-- **multi-Step Forms** - Interactive forms that engage customers, visitors, and web traffic in order to covert into leads and or data analytics
+- **AI workflows** – Prompt engineering and process integrations that make AI output more reliable and queries less expensive
+- **Custom security systems** – Home networking and video security with high-resolution AI cameras, real-time motion analytics, encrypted cloud storage and instant remote access
+- **360° virtual tours** – Interactive tours for condominium developments, hotels, real estate and commercial retail
 
 ## Featured projects
 
-### ☀️ SunnPro Solar Site & Calculator
-I built the original SunnPro site around 2020 in PHP and MySQL. In 2026 I audited it and rebuilt it as a Next.js 15 + TypeScript static site with a three-step savings calculator, a printable homeowner report and a WCAG 2.2 AA design system. Lighthouse scores 100 for accessibility, best practices and SEO. The rebuild removed every issue from my security audit of the old code, including a password-reset back door, guessable report links, XSS and leaked API keys.
+### ☀️ Sun Project Solar Site & Calculator
+As owner of a solar company, I built this site for our customers: a place to see exactly what a system would cost, online or alongside a representative, with no pushy sales pitch and no pressure to buy more than they need. The original let homeowners design their entire solar system online using satellite photos of their own roof. I created it in 2020 in PHP and MySQL.
+
+This version is a demo of what once was, rebuilt in 2026 as a Next.js 15 + TypeScript static site with a three-step savings calculator, a printable homeowner report and a WCAG 2.2 AA design system. The satellite roof tool is not included. It scores 100 in Lighthouse for accessibility, best practices and SEO. Before the rebuild, I audited the original code, and the new site resolves every issue I found, including a password-reset back door, guessable report links, XSS and leaked API keys.
 **Live:** [sunnproject.vercel.app](https://sunnproject.vercel.app) · bilingual version on [my portfolio](https://coreymcdaniel.com/projects/solar-site/)
 
 ### 🧭 Portfolio and Utilities Toolkit
-My personal site, with project pages and demos plus 127 privacy-first browser utilities across 16 workbenches. Static HTML, CSS and JavaScript on GitHub Pages.
+My personal site, with project pages, demos and 100+ privacy-first browser utilities across 16 workbenches. Built with static HTML, CSS and JavaScript on GitHub Pages.
 **Live:** [coreymcdaniel.com](https://coreymcdaniel.com) · [Utilities](https://coreymcdaniel.com/utilities/) · [Repo](https://github.com/coreymcd37/corey)
 
-### ⚡ Ai Efficiency Optimizer Prompt
-An open agent skill and guide for saving money and usage credit when using AI models. Install it as a skill or paste it as a system prompt in ChatGPT, Claude, Gemini, Copilot or the API, with evals and a cost estimator included.
-**Repo:** [ai-efficiency-optimizer-prompt](https://github.com/coreymcd37/ai-efficiency-optimizer-prompt) · open to contributions
+### ⚡ Prompt Engineering Efficient Optimizer 
+An open agent collaborative repo I started to create rules and a new skill with a guide for reducing cost and usage credits with AI models. Install it as a skill or paste it as a system prompt in ChatGPT, Claude, Gemini, Copilot or the API. Includes evals and a cost estimator.
+**Repo:** [ai-efficiency-optimizer-prompt](https://github.com/coreymcd37/ai-efficiency-optimizer-prompt) · Not yet completed and is open to contributions
 
 ### More on my site
 [CMD-R](https://coreymcdaniel.com/projects/cmd-r/) (browser arcade game) · [Government Funding Pathways](https://coreymcdaniel.com/projects/funding-gateway/) · [Credit Reset Planner](https://coreymcdaniel.com/projects/credit-reset-planner/) · [Cognitive Prism](https://coreymcdaniel.com/projects/cognitive-prism/) · [Research Finder](https://coreymcdaniel.com/projects/research-finder/)
 
-## Open source
+## Open source & Non Profit
+
+🤲 Worked closely with Children's Day USA in Long Beach, California. I sponsored events, presented awards and spoke with youth about solar energy and how a home can be powered by the sun.
 
 🌍 Contributed Russian and Spanish translations to [Mealie](https://github.com/mealie-recipes/mealie), a self-hosted recipe manager, via [Crowdin](https://crowdin.com/project/mealie).
 
-## Skills and stack
+## Skills and Tools
 
+- **Experienced A+:** Hardware and software. Built a network operations center (NOC) in Colorado Springs, Colorado, for a wireless internet startup, then engineered the wireless relay from Colorado Springs to downtown Denver Well Fargo building.
 - **Languages:** TypeScript, JavaScript, HTML, CSS, Python (scripting), PHP and MySQL (earlier work)
-- **Frameworks:** Next.js (App Router, static export), React
+- **Frameworks and tools:** Next.js (App Router, static export), React, WordPress, Figma
 - **Styling:** CSS Modules, CSS custom properties, design tokens
-- **Quality:** Lighthouse, axe-core accessibility testing, WCAG 2.2 AA contrast checks, responsive testing from 320 to 1920 px
-- **SEO:** keyword research, structured data, sitemaps, canonical URLs
-- **Security:** code audits, OWASP-style fixes (XSS, IDOR, secrets handling)
-- **Hosting and tools:** Git, GitHub, GitHub Pages, Vercel
+- **Quality:** Lighthouse, axe-core, WCAG 2.2 AA contrast checks, responsive testing from 320 to 1920 px, analytics, Google Trends and Search Console
+- **SEO:** Keyword research, structured data, sitemaps, canonical URLs, audits and reporting
+- **Security:** Code audits and OWASP-style fixes (XSS, IDOR, secrets handling); hardening data, sites and forms on the internet and on intranets
+- **Hosting:** Git, GitHub, GitHub Pages, Vercel
 
 ## How I work
 
-My approach is about building strong relationships, bringing fresh ideas, and leading a team to make them happen. I stay connected with clients and partners, because trust opens the best doors. I'm always looking for new strategies, whether that's a new partnership, a better way to reach customers, or a creative way to grow and engage an audience. I like to test ideas quickly and adjust based on the results. On the management side, I set clear goals, keep everyone aligned on priorities, and coach my team so they feel supported and motivated. I keep an eye on the numbers, but my real focus is on teamwork and steady momentum that drives results and benefits everyone involved.
+I work head on and address situations like opportunities. Strong relationships come first, and I keep building them. I value fresh ideas, innovation and creating opportunities, backed by accuracy and a plan that can be measured and adjusted.
 
 ## Contact
 
