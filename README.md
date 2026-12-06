@@ -43,14 +43,29 @@ An open agent collaborative repo I started to create rules and a new skill with 
 
 ## Skills and Tools
 
-- **Experienced A+:** Hardware and software. Built a network operations center (NOC) in Colorado Springs, Colorado, for a wireless internet startup, then engineered the wireless relay from Colorado Springs to downtown Denver Well Fargo building.
-- **Languages:** TypeScript, JavaScript, HTML, CSS, Python (scripting), PHP and MySQL (earlier work)
-- **Frameworks and tools:** Next.js (App Router, static export), React, WordPress, Figma
-- **Styling:** CSS Modules, CSS custom properties, design tokens
-- **Quality:** Lighthouse, axe-core, WCAG 2.2 AA contrast checks, responsive testing from 320 to 1920 px, analytics, Google Trends and Search Console
-- **SEO:** Keyword research, structured data, sitemaps, canonical URLs, audits and reporting
-- **Security:** Code audits and OWASP-style fixes (XSS, IDOR, secrets handling); hardening data, sites and forms on the internet and on intranets
-- **Hosting:** Git, GitHub, GitHub Pages, Vercel
+### 🟡 Experience
+
+**A+ hardware and software.** Built a network operations center (NOC) in Colorado Springs, Colorado, for a wireless internet startup, then engineered the wireless relay from Colorado Springs to the downtown Denver Wells Fargo building.
+
+### 🟡 Development
+
+**Languages:** TypeScript, JavaScript, HTML, CSS, Python (scripting), PHP and MySQL (earlier work)
+
+**Frameworks and tools:** Next.js (App Router, static export), React, WordPress, Figma
+
+**Styling:** CSS Modules, CSS custom properties, design tokens
+
+**Hosting:** Git, GitHub, GitHub Pages, Vercel
+
+### 🟡 Quality and Growth
+
+**Quality:** Lighthouse, axe-core, WCAG 2.2 AA contrast checks, responsive testing from 320 to 1920 px, analytics, Google Trends and Search Console
+
+**SEO:** Keyword research, structured data, sitemaps, canonical URLs, audits and reporting
+
+### 🟡 Security
+
+**Security:** Code audits and OWASP-style fixes (XSS, IDOR, secrets handling); hardening data, sites and forms on the internet and on intranets
 
 ## How I work
 
