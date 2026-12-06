@@ -43,29 +43,59 @@ An open agent collaborative repo I started to create rules and a new skill with 
 
 ## Skills and Tools
 
-### 🟡 Experience
+- 📡 **Experienced A+**
+  - Hardware and software
+  - Built a network operations center (NOC) in Colorado Springs, Colorado, for a wireless internet startup
+  - Engineered the wireless relay from Colorado Springs to the downtown Denver Wells Fargo building
 
-**A+ hardware and software.** Built a network operations center (NOC) in Colorado Springs, Colorado, for a wireless internet startup, then engineered the wireless relay from Colorado Springs to the downtown Denver Wells Fargo building.
+- 🎬 **Videography and Editing**
+  - Professional videography, from planning and shooting to final delivery
+  - Video editing, color correction and grading, audio cleanup and motion graphics
+  - Cinematic b-roll, aerial footage and property walkthrough videos
 
-### 🟡 Development
+- 🌐 **360° Virtual Tours**
+  - 360° photography and capture for interactive, immersive tours
+  - Stitching, editing and retouching of panoramic imagery
+  - Tour design and hotspot navigation, branding, floor plans and embedded media
+  - Published and optimized for web, mobile and VR viewing
 
-**Languages:** TypeScript, JavaScript, HTML, CSS, Python (scripting), PHP and MySQL (earlier work)
+- 🚁 **Drone Mapping and 3D Modeling**
+  - High-quality drone aerial photography, video and 3D mapping
+  - Photogrammetry, orthomosaic maps and 3D model creation
+  - Flight planning, safe operation and FAA-compliant practices
+  - Site documentation for real estate, construction and development projects
 
-**Frameworks and tools:** Next.js (App Router, static export), React, WordPress, Figma
+- 💻 **Languages**
+  - TypeScript, JavaScript, HTML, CSS
+  - Python (scripting)
+  - PHP and MySQL (earlier work)
 
-**Styling:** CSS Modules, CSS custom properties, design tokens
+- 🧱 **Frameworks and tools**
+  - Next.js (App Router, static export), React
+  - WordPress, Figma
 
-**Hosting:** Git, GitHub, GitHub Pages, Vercel
+- 🎨 **Styling**
+  - CSS Modules, CSS custom properties, design tokens
 
-### 🟡 Quality and Growth
+- ✅ **Quality**
+  - Lighthouse, axe-core
+  - WCAG 2.2 AA contrast checks
+  - Responsive testing from 320 to 1920 px
+  - Analytics, Google Trends and Search Console
 
-**Quality:** Lighthouse, axe-core, WCAG 2.2 AA contrast checks, responsive testing from 320 to 1920 px, analytics, Google Trends and Search Console
+- 🔍 **SEO**
+  - Keyword research, structured data
+  - Sitemaps, canonical URLs
+  - Audits and reporting
 
-**SEO:** Keyword research, structured data, sitemaps, canonical URLs, audits and reporting
+- 🔒 **Security**
+  - Code audits and OWASP-style fixes (XSS, IDOR, secrets handling)
+  - Hardening data, sites and forms on the internet and on intranets
 
-### 🟡 Security
+- ☁️ **Hosting**
+  - Git, GitHub, GitHub Pages, Vercel, VPS, Intranet
 
-**Security:** Code audits and OWASP-style fixes (XSS, IDOR, secrets handling); hardening data, sites and forms on the internet and on intranets
+    
 
 ## How I work
 
